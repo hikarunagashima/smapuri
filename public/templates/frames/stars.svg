@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" fill="none">
+  <!-- Star frame border -->
+  <rect x="24" y="24" width="976" height="976" rx="36" stroke="#FFD700" stroke-width="16" fill="none" opacity="0.6"/>
+  <rect x="40" y="40" width="944" height="944" rx="28" stroke="#FFC0CB" stroke-width="4" fill="none"/>
+  <!-- Scattered stars -->
+  <g fill="#FFD700" opacity="0.7">
+    <path d="M12 0L14.59 8.41L23 11L14.59 13.59L12 22L9.41 13.59L1 11L9.41 8.41Z" transform="translate(60,60) scale(2)"/>
+    <path d="M12 0L14.59 8.41L23 11L14.59 13.59L12 22L9.41 13.59L1 11L9.41 8.41Z" transform="translate(920,50) scale(1.8)"/>
+    <path d="M12 0L14.59 8.41L23 11L14.59 13.59L12 22L9.41 13.59L1 11L9.41 8.41Z" transform="translate(50,920) scale(1.6)"/>
+    <path d="M12 0L14.59 8.41L23 11L14.59 13.59L12 22L9.41 13.59L1 11L9.41 8.41Z" transform="translate(930,930) scale(2.2)"/>
+    <path d="M12 0L14.59 8.41L23 11L14.59 13.59L12 22L9.41 13.59L1 11L9.41 8.41Z" transform="translate(500,40) scale(1.4)"/>
+    <path d="M12 0L14.59 8.41L23 11L14.59 13.59L12 22L9.41 13.59L1 11L9.41 8.41Z" transform="translate(40,500) scale(1.2)"/>
+    <path d="M12 0L14.59 8.41L23 11L14.59 13.59L12 22L9.41 13.59L1 11L9.41 8.41Z" transform="translate(970,500) scale(1.5)"/>
+    <path d="M12 0L14.59 8.41L23 11L14.59 13.59L12 22L9.41 13.59L1 11L9.41 8.41Z" transform="translate(500,970) scale(1.3)"/>
+  </g>
+</svg>

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="bgGradM" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FF6EB4"/>
+      <stop offset="50%" stop-color="#FF4DA6"/>
+      <stop offset="100%" stop-color="#C77DFF"/>
+    </linearGradient>
+    <linearGradient id="textGradM" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#FFE8F0"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Maskable: 背景を端まで拡張（safe area: 中央80%） -->
+  <rect x="0" y="0" width="512" height="512" fill="url(#bgGradM)"/>
+
+  <!-- 中央にテキスト（safe areaの中） -->
+  <text x="256" y="290"
+        font-family="'Hiragino Maru Gothic ProN', 'Rounded Mplus 1c', system-ui, sans-serif"
+        font-size="86"
+        font-weight="900"
+        text-anchor="middle"
+        fill="url(#textGradM)">スマプリ</text>
+
+  <!-- キラキラ -->
+  <g fill="#FFFFFF" opacity="0.85">
+    <path d="M 140 160 L 146 176 L 162 176 L 149 186 L 154 202 L 140 192 L 126 202 L 131 186 L 118 176 L 134 176 Z"/>
+    <path d="M 372 160 L 378 176 L 394 176 L 381 186 L 386 202 L 372 192 L 358 202 L 363 186 L 350 176 L 366 176 Z" opacity="0.8"/>
+    <path d="M 256 340 L 262 354 L 277 354 L 265 363 L 270 378 L 256 369 L 242 378 L 247 363 L 235 354 L 250 354 Z"/>
+  </g>
+</svg>

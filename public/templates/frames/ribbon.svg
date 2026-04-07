@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" fill="none">
+  <!-- Ribbon frame -->
+  <rect x="16" y="16" width="992" height="992" rx="48" stroke="url(#ribbonGrad)" stroke-width="20" fill="none"/>
+  <!-- Top ribbon bow -->
+  <g transform="translate(462, 0)">
+    <ellipse cx="-30" cy="24" rx="40" ry="20" fill="#FF69B4" opacity="0.8"/>
+    <ellipse cx="130" cy="24" rx="40" ry="20" fill="#FF69B4" opacity="0.8"/>
+    <rect x="30" y="10" width="40" height="28" rx="4" fill="#DB2777"/>
+    <path d="M30 38 L10 60 L90 60 L70 38" fill="#DB2777" opacity="0.6"/>
+  </g>
+  <!-- Side ribbons -->
+  <line x1="0" y1="28" x2="430" y2="28" stroke="#FFB6C1" stroke-width="3"/>
+  <line x1="594" y1="28" x2="1024" y2="28" stroke="#FFB6C1" stroke-width="3"/>
+  <defs>
+    <linearGradient id="ribbonGrad" x1="0" y1="0" x2="1024" y2="1024">
+      <stop offset="0%" stop-color="#FF69B4"/>
+      <stop offset="50%" stop-color="#DA70D6"/>
+      <stop offset="100%" stop-color="#FF69B4"/>
+    </linearGradient>
+  </defs>
+</svg>

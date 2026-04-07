@@ -1,0 +1,138 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Rounded+Mplus+1c:wght@400;700&display=swap');
+
+@theme {
+  --color-neon-pink: #FF4DA6;
+  --color-neon-pink-dark: #D4408A;
+  --color-neon-purple: #C77DFF;
+  --color-soft-pink: #FFB8D4;
+  --color-cream: #FFF8FA;
+  --color-glass: rgba(255, 255, 255, 0.75);
+  --color-glow-pink: rgba(255, 77, 166, 0.35);
+  --color-glow-purple: rgba(199, 125, 255, 0.25);
+}
+
+:root {
+  --font-family: "Rounded Mplus 1c", "Hiragino Maru Gothic ProN", "Kosugi Maru",
+                 "Hiragino Kaku Gothic ProN", "Noto Sans JP", system-ui, sans-serif;
+}
+
+html, body {
+  font-family: var(--font-family);
+  background: linear-gradient(180deg, #FFF8FA, #FFE8F0);
+  min-height: 100dvh;
+  overscroll-behavior: none;
+  -webkit-tap-highlight-color: transparent;
+  user-select: none;
+  -webkit-user-select: none;
+  word-break: keep-all;
+  overflow-wrap: break-word;
+}
+
+/* ぷくぷくボタン — プリクラ機UI風 */
+.btn-puffy {
+  background: linear-gradient(180deg, #FF6EB4, #FF4DA6);
+  color: white;
+  font-weight: 700;
+  border-radius: 9999px;
+  padding: 14px 32px;
+  border-top: 2px solid rgba(255, 255, 255, 0.4);
+  box-shadow:
+    0 4px 0 #D4408A,
+    0 6px 16px rgba(255, 77, 166, 0.3);
+  transition: transform 0.15s, box-shadow 0.15s;
+}
+.btn-puffy:active {
+  transform: translateY(2px);
+  box-shadow:
+    0 1px 0 #D4408A,
+    0 2px 8px rgba(255, 77, 166, 0.2);
+}
+
+/* セカンダリぷくぷくボタン */
+.btn-puffy-secondary {
+  background: linear-gradient(180deg, #ffffff, #FFF0F5);
+  color: #FF4DA6;
+  font-weight: 700;
+  border-radius: 9999px;
+  padding: 12px 28px;
+  border: 2px solid #FFB8D4;
+  border-top: 2px solid rgba(255, 255, 255, 0.8);
+  box-shadow:
+    0 3px 0 #FFD6E8,
+    0 4px 12px rgba(255, 77, 166, 0.15);
+  transition: transform 0.15s, box-shadow 0.15s;
+}
+.btn-puffy-secondary:active {
+  transform: translateY(2px);
+  box-shadow: 0 1px 0 #FFD6E8;
+}
+
+/* グラスパネル */
+.glass-panel {
+  background: rgba(255, 255, 255, 0.75);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border-radius: 24px;
+  border: 1px solid rgba(255, 255, 255, 0.5);
+  box-shadow: 0 4px 20px rgba(255, 77, 166, 0.1);
+}
+
+/* カメラフラッシュ */
+@keyframes flash {
+  0% { opacity: 0; }
+  10% { opacity: 1; }
+  100% { opacity: 0; }
+}
+.animate-flash {
+  animation: flash 0.5s ease-out;
+}
+
+/* キラキラアニメーション */
+@keyframes sparkle-spin {
+  0% { transform: rotate(0deg) scale(1); }
+  50% { transform: rotate(180deg) scale(1.2); }
+  100% { transform: rotate(360deg) scale(1); }
+}
+@keyframes sparkle-pulse {
+  0%, 100% { opacity: 0.4; transform: scale(0.8); }
+  50% { opacity: 1; transform: scale(1.2); }
+}
+@keyframes bounce-in {
+  0% { transform: scale(0.3); opacity: 0; }
+  50% { transform: scale(1.05); }
+  70% { transform: scale(0.95); }
+  100% { transform: scale(1); opacity: 1; }
+}
+.animate-sparkle-spin {
+  animation: sparkle-spin 2s ease-in-out infinite;
+}
+.animate-sparkle-pulse {
+  animation: sparkle-pulse 1.5s ease-in-out infinite;
+}
+.animate-bounce-in {
+  animation: bounce-in 0.5s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+/* ボタン押下フィードバック */
+.btn-press:active {
+  transform: scale(0.92);
+}
+
+/* 横スクロール（スクロールバー非表示） */
+.scroll-strip {
+  overflow-x: auto;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+.scroll-strip::-webkit-scrollbar {
+  display: none;
+}
+
+/* セーフエリア */
+.safe-top {
+  padding-top: env(safe-area-inset-top, 0px);
+}
+.safe-bottom {
+  padding-bottom: env(safe-area-inset-bottom, 0px);
+}
